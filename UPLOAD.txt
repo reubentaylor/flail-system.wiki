@@ -1,0 +1,26 @@
+FLAIL! Wiki — starter pages
+===========================
+
+These are GitHub Wiki pages (Markdown). File names are the page slugs;
+_Sidebar.md is the navigation, _Footer.md the footer, Home.md the landing page.
+Links use [[Display Text|Slug]] form. Non-.md files (like this one) are ignored by the wiki.
+
+To publish (clone the wiki repo and push):
+
+  1. On GitHub, open your repo's "Wiki" tab and create the first page once
+     (this initialises the wiki repo). Then:
+
+  git clone https://github.com/reubentaylor/flail-system.wiki.git
+  # copy every .md file from this folder into the clone, then:
+  cd flail-system.wiki
+  git add -A
+  git commit -m "Add FLAIL system wiki starter pages"
+  git push
+
+  (PowerShell: Copy-Item .\*.md -Destination C:\path\to\flail-system.wiki\ )
+
+Or paste pages one at a time via the GitHub Wiki web editor using the file
+names (minus .md) as the page titles.
+
+Edit freely — these are first drafts grounded in the rulebook and the system's
+behaviour. Add screenshots where the pages mention panels/cards.
